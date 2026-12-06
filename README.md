@@ -147,7 +147,7 @@ Each namespace (`dashboard`, `onboarding`, `errors`, `validation`, `sample`) is 
 
 ## Lessons so far
 
-- **Black Ice locale arguments must be lowercase** (`es-es`). `es-ES` returns every field as `null` without an error, so the ontology looks empty. Both prompts force lowercase.
+- **Locale arguments to Black Ice are case-insensitive.** Black Ice normalizes casing, so `es-ES` and `es-es` return the same results. Both prompts pass lowercase (`es-es`) for consistency.
 - **A missing label is not a new concept.** If the English concept exists, the Spanish wording goes in as a *target label* (`propose_translation`). Only terms with no concept go to the Candidates queue.
 - **Design for "nothing happened."** A weekly job that always opens a PR trains people to ignore it.
 - **Test drift on purpose.** We broke a term in Black Ice, renamed a concept and then reverted the change. Each time, the audit had to notice.
