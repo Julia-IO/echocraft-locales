@@ -8,12 +8,12 @@ es-ES corpus against the current state of the Black Ice ontology, because
 terms can change status, gain forbidden variants, or change market
 availability after a string was written.
 
-**Black Ice locale casing**: always pass locales to Black Ice tools as
-lowercase (`es-es`, `en-us`), never `es-ES`. The uppercase form does not
-error — it silently returns `term: null`, `status: null`,
-`availability: null`. If *every* concept comes back null, treat it as a
-casing/connection failure: stop and write that as the only finding in the
-report instead of reporting the whole ontology as missing.
+**Black Ice locales**: pass locales to Black Ice tools as lowercase
+(`es-es`, `en-us`) for consistency; Black Ice normalizes casing, so
+`es-ES` also works. If *every* concept comes back with `term`, `status`
+and `availability` all null, treat it as a connection problem: stop and
+write that as the only finding in the report instead of reporting the
+whole ontology as missing.
 
 ## 1. Load the ontology (once per run)
 
