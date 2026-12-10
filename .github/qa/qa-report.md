@@ -1,14 +1,23 @@
-**es-ES sync:** 1 key retranslated (`export.stems_option`), 3 flagged. The other 14 `export.*` keys were already synced and are unchanged. `validate_translation`: 0 violations.
+**6 keys translated (`session_tools`), 6 flagged. Black Ice was unavailable for this run: the MCP server refused the connection because it needs a new sign-in. No terminology governance was applied.**
 
-### Black Ice ontology terms used
-- Stem Export (feat_00000273): no es-ES term (`term`/`status` null; queried as `es-es`). Used "stems".
+### Needs human review
+- **Black Ice unavailable.** None of `get_market_profile`, `check_term`, `validate_translation`, `propose_translation` or `suggest_candidates` could be called. Terms come from existing `locales/es-ES/` strings, and the register (informal "tú") matches those files. A reviewer should re-run this job after Black Ice is authorized, or check every term below by hand.
+- Terminology gaps not written back to Black Ice (nothing was proposed or queued):
+  - Pitch Correction → "corrección de afinación" (`session_tools:session_tools.pitch_correction_cta`)
+  - Chord Detection → "Detección de acordes" (`session_tools:session_tools.chord_detection_hint`)
+  - Reference Track → "pista de referencia" (`session_tools:session_tools.reference_track_label`)
 
-### New term candidates
-- Stem Export (feat_00000273): proposed "exportación de stems" (feature name) and "Exportar stems" (UI action). The market profile golden example "Exportar pistas separadas (stems)" is 33 chars, which is over the 32-char maximum and nearly 3× the 12-char EN source on an [EXPANSION RISK] checkbox, so I used the short form.
-
-### Structural i18n issues
-- `export.stems_count_singular` / `_plural` (carried over): these are still two separate keys, not one ICU `{count, plural, …}` message. Spanish's one/other split works for now, but please migrate.
+### Ontology terms used (not checked in Black Ice; taken from existing es-ES files)
+- Generador de melodías: consistent with `dashboard:nav.melody_generator` and `onboarding:…melody_generator`
+- Analizador de loudness: consistent with `onboarding` and `export:…loudness_check_title`
+- Historial de versiones: consistent with `onboarding:…version_history`
+- corrección de afinación / Detección de acordes / pista de referencia: new wording; whether these concepts exist in Black Ice is unknown
 
 ### Consistency / drift
-- `export.stems_option`: the change from "Exportar stems con separación de stems" to "Exportar stems" drops the wrong Stem Separation concept and matches `stems_count_*` ("stem listo/stems listos").
-- The terminology rules ask for "stems" to be clarified as "pistas separadas" on first mention. There's no room for that in this checkbox. Consider a tooltip ("Exporta cada pista o bus como un archivo de audio independiente."). Avoid "separación" wording here so it doesn't get confused with Stem Separation.
+- `melody_cta`: rewritten as "Usar el Generador de melodías" to fit the button. The idea of generating a melody is carried by the feature name instead of a separate verb.
+- Capitalization of new feature names isn't settled yet. "Detección de acordes" starts with a capital at the start of a sentence, while "corrección de afinación" is lowercase in the middle of one. Existing terms use sentence case, so this should be confirmed once the terms are in Black Ice.
+
+### Needs design review
+- `session_tools:session_tools.history_link`: "Restaurar del Historial de versiones", 36 vs 28 characters (en-US). Caused by: Historial de versiones.
+- `session_tools:session_tools.pitch_correction_cta`: "Aplicar corrección de afinación", 31 vs 22 characters. Caused by: corrección de afinación.
+- `session_tools:session_tools.reference_track_label`: "Añadir pista de referencia", 26 vs 21 characters. Caused by: pista de referencia.
