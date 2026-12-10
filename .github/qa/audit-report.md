@@ -82,7 +82,7 @@ None. 0 `forbidden`, 0 `info` (54 texts scanned). No concept has allowed/forbidd
 
 ## Market availability
 
-No `planned` / `not_available` concepts in es-es. Unknown (`not_set`) availability — listed once, not flagged per string: all concepts except Virtual Synths, Track Metadata Editor, Version History, Additional User Seats (`available`). Notably, no es-es concept is marked `not_available`, so the market profile's rule "never promote Distribution, region-licensed sound packs or AI Style Transfer unless marked available" cannot be confirmed: `feat_00000019` One-Click Distribution and `ai t_00000002` Style Transfer are `not_set` in es-es while en-us marks them `available`. Strings: `onboarding:plan_features.one_click_distribution` (174), `onboarding:plan_features.style_transfer` (171), `export:export.distribution_cta` (24), `export:export.loudness_*` n/a.
+No `planned` / `not_available` concepts in es-es. Unknown (`not_set`) availability — listed once, not flagged per string: all concepts except Virtual Synths, Track Metadata Editor, Version History, Additional User Seats (`available`). Notably, no es-es concept is marked `not_available`, so the market profile's rule "never promote Distribution, region-licensed sound packs or AI Style Transfer unless marked available" cannot be confirmed: `feat_00000019` One-Click Distribution and `ai t_00000002` Style Transfer are `not_set` in es-es while en-us marks them `available`. Strings: `onboarding:plan_features.one_click_distribution` (174), `onboarding:plan_features.style_transfer` (171), `export:export.distribution_cta` (24).
 
 ## Target labels proposed
 
@@ -108,7 +108,6 @@ Response: `added: 8`, `counted_as_repeats: 2`, `hidden_previously_rejected: 0`, 
 ## Other observations
 
 - 7 concepts (`add-_00000001..3`, `ai t_00000001..4`) have IDs containing a space or hyphen-underscore that `check_term` does not resolve by ID; they were checked by name instead. Worth fixing in Black Ice.
-- `onboarding:plan_features.mastering_chain` and others unchanged from prior observations.
 - Not mapped, per market profile: "Mixer"→"Mezclador", "Loop"→"Bucle" (profile says keep English "loop(s)").
 
 ## Affected string IDs
