@@ -1,14 +1,19 @@
-**es-ES sync:** 1 key retranslated (`export.stems_option`), 3 flagged. The other 14 `export.*` keys were already synced and are unchanged. `validate_translation`: 0 violations.
+**es-ES sync:** 6 keys translated (new `session_tools.json`), 4 flagged. `validate_translation`: 0 violations.
 
 ### Black Ice ontology terms used
-- Stem Export (feat_00000273): no es-ES term (`term`/`status` null; queried as `es-es`). Used "stems".
+- Generador de melodías (ai t_00000001): approved, available.
+- Analizador de loudness (feat_00000017): approved, but **not_available in es-es** (see drift).
+- Historial de versiones (feat_00000018): approved, available.
+- Pitch Correction, Chord Detection, Reference Track: no concept. Used "corrección de afinación", "detección de acordes", "pista de referencia".
 
-### New term candidates
-- Stem Export (feat_00000273): proposed "exportación de stems" (feature name) and "Exportar stems" (UI action). The market profile golden example "Exportar pistas separadas (stems)" is 33 chars, which is over the 32-char maximum and nearly 3× the 12-char EN source on an [EXPANSION RISK] checkbox, so I used the short form.
-
-### Structural i18n issues
-- `export.stems_count_singular` / `_plural` (carried over): these are still two separate keys, not one ICU `{count, plural, …}` message. Spanish's one/other split works for now, but please migrate.
+### New-concept candidates
+3 candidates sent to the Black Ice queue (3 added, 0 repeats, 0 previously rejected).
 
 ### Consistency / drift
-- `export.stems_option`: the change from "Exportar stems con separación de stems" to "Exportar stems" drops the wrong Stem Separation concept and matches `stems_count_*` ("stem listo/stems listos").
-- The terminology rules ask for "stems" to be clarified as "pistas separadas" on first mention. There's no room for that in this checkbox. Consider a tooltip ("Exporta cada pista o bus como un archivo de audio independiente."). Avoid "separación" wording here so it doesn't get confused with Stem Separation.
+- `session_tools.loudness_hint` promotes the Loudness Analyzer, which Black Ice marks not_available for es-es. The string is translated anyway, since `export.loudness_check_title` already ships it. Please confirm whether the panel should be shown in this market.
+- Mid-sentence feature names are lowercase ("Usar el generador de melodías"), matching existing es-ES usage (`export.mastering_chain_toggle`, `sample.field_key_helper`). The market profile says domain names keep source capitals, so that convention needs a decision across all files.
+
+### Needs design review
+- `session_tools:session_tools.history_link`: "Restaurar desde el historial de versiones" is 41 chars vs 28 EN (+46%, budget ~36). Caused by the term "Historial de versiones".
+- `session_tools:session_tools.pitch_correction_cta`: "Aplicar corrección de afinación" is 31 chars vs 22 EN (+41%, budget ~29), and 4 words where the button limit is 3. Caused by the term "corrección de afinación" (proposed).
+- `session_tools:session_tools.melody_cta`: "Usar el generador de melodías" is 29 chars vs 39 EN, which fits. It is 5 words on a button (limit 3) because the governed term alone is 3 words.
