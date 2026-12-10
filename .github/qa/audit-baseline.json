@@ -1,218 +1,347 @@
 {
-  "generated": "2026-11-09",
+  "generated": "2026-12-10",
   "concepts": {
-    "feat_00000001": {
-      "en_term": "MIDI Editor",
-      "term": "editor MIDI",
+    "add-_00000002": {
+      "en_term": "Extra Sample Storage",
+      "term": "almacenamiento adicional de samples",
       "status": "approved",
       "availability": "available"
     },
-    "feat_00000002": {
-      "en_term": "Pattern Sequencer",
-      "term": "secuenciador de patrones",
-      "status": "pending",
-      "availability": "available"
-    },
-    "feat_00000003": {
-      "en_term": "Virtual Instrument",
-      "term": "instrumento virtual",
-      "status": "pending",
-      "availability": "available"
-    },
-    "feat_00000004": {
-      "en_term": "Multitrack Recording",
-      "term": "grabación multipista",
-      "status": "approved",
-      "availability": "available"
-    },
-    "feat_00000005": {
-      "en_term": "MP3 Export",
-      "term": "exportación MP3",
-      "status": "approved",
-      "availability": "available"
-    },
-    "feat_00000006": {
-      "en_term": "Piano Roll",
-      "term": "piano roll",
-      "status": "pending",
-      "availability": "available"
-    },
-    "feat_00000008": {
-      "en_term": "Sample Library",
-      "term": "biblioteca de samples",
-      "status": "pending",
-      "availability": "available"
-    },
-    "feat_00000009": {
-      "en_term": "Effects Rack",
-      "term": "rack de efectos",
-      "status": "approved",
-      "availability": "available"
-    },
-    "feat_00000010": {
-      "en_term": "Melody Generator",
-      "en_previous_terms": [
-        "Melody Composer"
-      ],
-      "term": "generador de melodías",
-      "status": "pending",
-      "availability": "available"
-    },
-    "feat_00000011": {
-      "en_term": "Mastering Chain",
-      "term": "cadena de masterización",
-      "status": "pending",
-      "availability": "available"
-    },
-    "feat_00000012": {
-      "en_term": "Style Transfer",
-      "term": "transferencia de estilo",
-      "status": "pending",
-      "availability": "available"
-    },
-    "feat_00000013": {
-      "en_term": "Chord Progression Generator",
-      "term": "generador de progresiones de acordes",
-      "status": "approved",
-      "availability": "planned"
-    },
-    "feat_00000014": {
-      "en_term": "WAV/FLAC Export",
-      "term": "exportación WAV/FLAC",
-      "status": "pending",
-      "availability": "available"
-    },
-    "feat_00000015": {
-      "en_term": "Shared Project",
-      "term": "proyecto compartido",
-      "status": "pending",
-      "availability": "available"
-    },
-    "feat_00000016": {
-      "en_term": "Comment & Marker",
-      "term": "comentario y marcador",
-      "status": "approved",
-      "availability": "not_available"
-    },
-    "feat_00000017": {
-      "en_term": "Version History",
-      "term": "historial de versiones",
-      "status": "pending",
-      "availability": "planned"
-    },
-    "feat_00000018": {
-      "en_term": "Jam Session",
-      "term": "jam session",
-      "status": "pending",
-      "availability": "available"
-    },
-    "feat_00000019": {
-      "en_term": "Loudness Analyzer",
-      "term": "analizador de loudness",
-      "status": "pending",
-      "availability": "available"
-    },
-    "feat_00000020": {
-      "en_term": "One-Click Distribution",
-      "term": "distribución con un clic",
-      "status": "pending",
-      "availability": "available"
-    },
-    "feat_00000021": {
-      "en_term": "Track Metadata Editor",
-      "term": "editor de metadatos de pista",
-      "status": "pending",
-      "availability": "available"
-    },
-    "feat_00000266": {
-      "en_term": "Punch-In Recording",
-      "term": "grabación con Punch-In",
-      "status": "approved",
-      "availability": "available"
-    },
-    "feat_00000267": {
-      "en_term": "Arrangement Timeline",
-      "term": "línea de tiempo de arreglos",
-      "status": "approved",
-      "availability": "available"
-    },
-    "feat_00000268": {
-      "en_term": "Scale Assistant",
-      "term": "asistente de escalas",
+    "ai t_00000005": {
+      "en_term": "Chord Detection",
+      "term": "detección de acordes",
       "status": "pending",
       "availability": "not_set"
-    },
-    "feat_00000269": {
-      "en_term": "Stem Separation",
-      "term": null,
-      "status": null,
-      "availability": null
-    },
-    "feat_00000270": {
-      "en_term": "Smart Mix Assistant",
-      "term": null,
-      "status": null,
-      "availability": null
-    },
-    "feat_00000271": {
-      "en_term": "Lyric Assistant",
-      "term": null,
-      "status": null,
-      "availability": null
-    },
-    "feat_00000272": {
-      "en_term": "AI Composition",
-      "term": "composición con IA",
-      "status": "pending",
-      "availability": "not_set"
-    },
-    "plan_00000001": {
-      "en_term": "Creator Starter",
-      "term": "Creator Starter",
-      "status": "pending",
-      "availability": "available"
-    },
-    "plan_00000002": {
-      "en_term": "Creator Pro",
-      "term": "Creator Pro",
-      "status": "pending",
-      "availability": "available"
-    },
-    "plan_00000003": {
-      "en_term": "Creator Max",
-      "term": "Creator Max",
-      "status": "pending",
-      "availability": "available"
-    },
-    "plan_00000004": {
-      "en_term": "Studio Starter",
-      "term": "Studio Starter",
-      "status": "pending",
-      "availability": "planned"
     },
     "plan_00000005": {
+      "en_term": "Studio Starter",
+      "term": "Studio Starter",
+      "status": "approved",
+      "availability": "available"
+    },
+    "plan_00000001": {
       "en_term": "Studio Pro",
       "term": "Studio Pro",
-      "status": "pending",
-      "availability": "planned"
+      "status": "approved",
+      "availability": "not_available"
     },
     "plan_00000006": {
       "en_term": "Studio Max",
       "term": "Studio Max",
-      "status": "pending",
-      "availability": "planned"
+      "status": "approved",
+      "availability": "not_available"
     },
-    "prod_00000001": {
-      "en_term": "Creator",
-      "term": "Creator",
-      "status": "pending",
+    "plan_00000002": {
+      "en_term": "Creator Starter",
+      "term": "Creator Starter",
+      "status": "approved",
       "availability": "available"
     },
-    "prod_00000002": {
+    "plan_00000003": {
+      "en_term": "Creator Pro",
+      "term": "Creator Pro",
+      "status": "approved",
+      "availability": "available"
+    },
+    "plan_00000004": {
+      "en_term": "Creator Max",
+      "term": "Creator Max",
+      "status": "approved",
+      "availability": "available"
+    },
+    "plan_00000025": {
+      "en_term": "Free Trial",
+      "term": "Prueba gratuita",
+      "status": "approved",
+      "availability": "available"
+    },
+    "plan_00000026": {
       "en_term": "Studio",
       "term": "Studio",
-      "status": "pending",
-      "availability": "planned"
+      "status": "approved",
+      "availability": "available"
+    },
+    "plan_00000014": {
+      "en_term": "Creator",
+      "term": "Creator",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000049": {
+      "en_term": "Virtual Instruments",
+      "en_previous_terms": [
+        "Virtual Instrument"
+      ],
+      "term": "Instrumentos virtuales",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000048": {
+      "en_term": "Scale Assistant",
+      "term": "Asistente de escalas",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000047": {
+      "en_term": "Chord Explorer",
+      "term": "Explorador de acordes",
+      "status": "approved",
+      "availability": "available"
+    },
+    "add-_00000003": {
+      "en_term": "Additional User Seats",
+      "term": "Usuarios adicionales",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000046": {
+      "en_term": "Interactive Lessons",
+      "term": "Lecciones interactivas",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000045": {
+      "en_term": "Instrument Presets",
+      "term": "Presets de instrumentos",
+      "status": "approved",
+      "availability": "available"
+    },
+    "proj_00000004": {
+      "en_term": "Track",
+      "term": "Pista",
+      "status": "approved",
+      "availability": "available"
+    },
+    "doma_00000008": {
+      "en_term": "Learning",
+      "term": "Aprendizaje",
+      "status": "approved",
+      "availability": "available"
+    },
+    "add-_00000001": {
+      "en_term": "Sound Pack",
+      "term": "Pack de sonidos",
+      "status": "approved",
+      "availability": "available"
+    },
+    "ai t_00000004": {
+      "en_term": "Drum Pattern Generator",
+      "term": "Generador de patrones de batería",
+      "status": "approved",
+      "availability": "available"
+    },
+    "doma_00000007": {
+      "en_term": "Instruments",
+      "term": "Instrumentos",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000044": {
+      "en_term": "Comments & Markers",
+      "en_previous_terms": [
+        "Comment & Marker"
+      ],
+      "term": "Comentarios y marcadores",
+      "status": "approved",
+      "availability": "available"
+    },
+    "proj_00000003": {
+      "en_term": "Pattern",
+      "term": "Patrón",
+      "status": "approved",
+      "availability": "available"
+    },
+    "proj_00000002": {
+      "en_term": "Take",
+      "term": "Toma",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000043": {
+      "en_term": "EQ & Compression",
+      "term": "EQ y compresión",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000042": {
+      "en_term": "Virtual Synths",
+      "term": "Sintetizadores virtuales",
+      "status": "approved",
+      "availability": "available"
+    },
+    "doma_00000006": {
+      "en_term": "Recording",
+      "term": "Grabación",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000041": {
+      "en_term": "Export",
+      "term": "Exportar",
+      "status": "approved",
+      "availability": "available"
+    },
+    "doma_00000005": {
+      "en_term": "Distribution",
+      "term": "Distribución",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000040": {
+      "en_term": "Punch-In Recording",
+      "term": "Grabación con punch-in",
+      "status": "approved",
+      "availability": "available"
+    },
+    "doma_00000004": {
+      "en_term": "Creation",
+      "term": "Creación",
+      "status": "approved",
+      "availability": "available"
+    },
+    "doma_00000003": {
+      "en_term": "Collaboration",
+      "term": "Colaboración",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000039": {
+      "en_term": "Track Metadata Editor",
+      "term": "Editor de metadatos del tema",
+      "status": "approved",
+      "availability": "not_available"
+    },
+    "feat_00000038": {
+      "en_term": "Effects Rack",
+      "term": "Rack de efectos",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000021": {
+      "en_term": "Audio Comping",
+      "term": "Comping de audio",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000020": {
+      "en_term": "Drum Machines",
+      "term": "Cajas de ritmos",
+      "status": "approved",
+      "availability": "available"
+    },
+    "doma_00000002": {
+      "en_term": "AI Composition",
+      "term": "Composición con IA",
+      "status": "approved",
+      "availability": "available"
+    },
+    "doma_00000001": {
+      "en_term": "Mixing & Mastering",
+      "term": "Mezcla y masterización",
+      "status": "approved",
+      "availability": "available"
+    },
+    "ai t_00000003": {
+      "en_term": "Chord Progression Generator",
+      "term": "Generador de progresiones de acordes",
+      "status": "approved",
+      "availability": "available"
+    },
+    "ai t_00000002": {
+      "en_term": "Style Transfer",
+      "term": "Transferencia de estilo",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000019": {
+      "en_term": "One-Click Distribution",
+      "term": "Distribución en un clic",
+      "status": "approved",
+      "availability": "not_available"
+    },
+    "feat_00000018": {
+      "en_term": "Version History",
+      "term": "Historial de versiones",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000017": {
+      "en_term": "Loudness Analyzer",
+      "term": "Analizador de loudness",
+      "status": "approved",
+      "availability": "not_available"
+    },
+    "feat_00000016": {
+      "en_term": "Pattern Sequencer",
+      "term": "Secuenciador de patrones",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000015": {
+      "en_term": "Mastering Chain",
+      "term": "Cadena de masterización",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000014": {
+      "en_term": "Arrangement Timeline",
+      "term": "Línea de tiempo del arreglo",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000013": {
+      "en_term": "Shared Projects",
+      "en_previous_terms": [
+        "Shared Project"
+      ],
+      "term": "Proyectos compartidos",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000012": {
+      "en_term": "Sample Library",
+      "term": "Librería de samples",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000011": {
+      "en_term": "Multitrack Recording",
+      "term": "Grabación multipista",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000010": {
+      "en_term": "Piano Roll",
+      "term": "Piano roll",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000009": {
+      "en_term": "Jam Session",
+      "term": "Jam Session",
+      "status": "approved",
+      "availability": "not_available"
+    },
+    "proj_00000001": {
+      "en_term": "Project",
+      "term": "Proyecto",
+      "status": "approved",
+      "availability": "available"
+    },
+    "ai t_00000001": {
+      "en_term": "Melody Generator",
+      "en_previous_terms": [
+        "Melody Composer"
+      ],
+      "term": "Generador de melodías",
+      "status": "approved",
+      "availability": "available"
+    },
+    "feat_00000008": {
+      "en_term": "MIDI Editor",
+      "term": "Editor MIDI",
+      "status": "approved",
+      "availability": "available"
     }
   }
 }
