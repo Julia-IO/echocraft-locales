@@ -1,0 +1,28 @@
+{
+  "_metadata": {
+    "product": "ECHOCRAFT",
+    "namespace": "session_tools",
+    "locale": "en-US",
+    "version": "1.0.0",
+    "generated": "2026-12-10",
+    "scope_note": "Session tools side panel in the studio view."
+  },
+
+  "session_tools": {
+    "melody_cta": "Generate a melody with Melody Generator",
+    "loudness_hint": "Loudness Analyzer checks your mix against streaming targets.",
+    "history_link": "Restore from Version History",
+    "pitch_correction_cta": "Apply Pitch Correction",
+    "chord_detection_hint": "Chord Detection finds the chords in any audio clip.",
+    "reference_track_label": "Add a Reference Track",
+
+    "_notes": {
+      "melody_cta": "Button. 'Melody Generator' is an ontology feature name. [EXPANSION RISK]",
+      "loudness_hint": "Helper text. 'Loudness Analyzer' is an ontology feature name.",
+      "history_link": "Inline link. 'Version History' is an ontology feature name.",
+      "pitch_correction_cta": "Button. 'Pitch Correction' is a new Echocraft feature: it corrects the pitch of a vocal or instrument recording to the nearest note of the project's key and scale.",
+      "chord_detection_hint": "Helper text. 'Chord Detection' is a new Echocraft AI tool: it analyzes an audio clip and identifies its chord progression, writing the chords to a MIDI clip.",
+      "reference_track_label": "Button. 'Reference Track' is a new Echocraft project object: a commercial song imported into a project for comparison while mixing; it is never exported or distributed."
+    }
+  }
+}
