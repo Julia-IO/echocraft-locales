@@ -1,0 +1,7 @@
+{
+  "export_button": "Export file",
+  "progress_toast": "Exporting your file. This may take a moment.",
+  "success_toast": "Export complete. Your file is ready to download.",
+  "error_toast": "Export failed. Please try again.",
+  "empty_toast": "Nothing to export. Add some content first."
+}
