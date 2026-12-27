@@ -1,0 +1,7 @@
+{
+  "export_button": "Exportar",
+  "progress_toast": "Exportando tu archivo. Puede tardar un poco.",
+  "success_toast": "Archivo exportado. Ya puedes descargarlo.",
+  "error_toast": "No se ha podido exportar. Vuelve a intentarlo.",
+  "empty_toast": "No hay nada que exportar. Añade contenido primero."
+}

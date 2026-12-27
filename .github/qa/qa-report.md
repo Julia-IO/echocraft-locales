@@ -1,14 +1,16 @@
-**es-ES sync:** 1 key retranslated (`export.stems_option`), 3 flagged. The other 14 `export.*` keys were already synced and are unchanged. `validate_translation`: 0 violations.
+**localize-es:** 5 keys translated (`locales/es-ES/en.json`, new file). 3 keys flagged (`export_button`, `success_toast`, `error_toast`).
 
-### Black Ice ontology terms used
-- Stem Export (feat_00000273): no es-ES term (`term`/`status` null; queried as `es-es`). Used "stems".
+**Ontology terms used**
+- `Export` (feat_00000041) → "Exportar": approved, available. Used as the verb in all 5 strings ("Exportar", "Exportando", "exportado", "exportar").
 
-### New term candidates
-- Stem Export (feat_00000273): proposed "exportación de stems" (feature name) and "Exportar stems" (UI action). The market profile golden example "Exportar pistas separadas (stems)" is 33 chars, which is over the 32-char maximum and nearly 3× the 12-char EN source on an [EXPANSION RISK] checkbox, so I used the short form.
+**Structural i18n issues**
+- `en.json` (en-US) is a new file whose flat keys have no namespace, `_metadata` or `_notes`. The filename looks like a locale code, not a namespace, so mirroring it as `es-ES/en.json` gives a Spanish file named `en.json`. Please confirm the intended namespace/filename.
+- No surface or length notes on these keys. Surfaces (button and toasts) were inferred from the key names.
 
-### Structural i18n issues
-- `export.stems_count_singular` / `_plural` (carried over): these are still two separate keys, not one ICU `{count, plural, …}` message. Spanish's one/other split works for now, but please migrate.
+**Consistency / drift**
+- `en:success_toast` duplicates `export:export.success_toast` (same en-US text). The existing es-ES string ("Listo. Ya puedes descargar tu archivo.") drops the governed term `Export`. The new string keeps it ("Archivo exportado. Ya puedes descargarlo."). Consider aligning the existing one, or reusing a single key.
+- `en:error_toast` is an error string outside `errors.*`, which goes against the `export` scope note ("Error strings stay in errors.*"). Its wording follows the market profile's golden example ("No se ha podido exportar…") but without the invented cause and "proyecto guardado" text.
+- `en:export_button` shortened to "Exportar" to fit the button (≤ 3 words, matches `project_card_export`). "archivo" is generic and was dropped. "Exportar archivo" (16 vs 11 chars) is the alternative if the button needs it.
 
-### Consistency / drift
-- `export.stems_option`: the change from "Exportar stems con separación de stems" to "Exportar stems" drops the wrong Stem Separation concept and matches `stems_count_*` ("stem listo/stems listos").
-- The terminology rules ask for "stems" to be clarified as "pistas separadas" on first mention. There's no room for that in this checkbox. Consider a tooltip ("Exporta cada pista o bus como un archivo de audio independiente."). Avoid "separación" wording here so it doesn't get confused with Stem Separation.
+**Needs design review**
+- `en:error_toast`: "No se ha podido exportar. Vuelve a intentarlo." is 46 chars vs 32 en-US (+44%, over the ~30% expansion in the market profile). No limit is stated. Term: `Export` ("exportar").
