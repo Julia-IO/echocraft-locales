@@ -1,0 +1,16 @@
+{
+  "_metadata": {
+    "product": "ECHOCRAFT",
+    "namespace": "editor",
+    "locale": "es-ES",
+    "version": "1.0.0",
+    "generated": "2026-12-28",
+    "scope_note": "Strings for the project editor. Shared error messages live in the errors namespace; reference errors.* keys instead of duplicating them here."
+  },
+
+  "melody_generator_prompt": "Elige tonalidad, escala y estado de ánimo: el Generador de melodías creará {variation_count} variaciones.",
+  "piano_roll_hint": "Abre el piano roll para editar las notas de tu clip MIDI.",
+  "version_history_restored": "Se ha restaurado tu proyecto desde el Historial de versiones.",
+  "sample_library_storage_low": "Tu Librería de samples está casi llena. {storage_link}",
+  "vocal_tuner_intro": "Usa el Afinador vocal para corregir las notas desafinadas de tus tomas de voz."
+}
